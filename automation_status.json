@@ -1,62 +1,62 @@
 {
-  "published_at": "2026-12-08T09:48:20.853196Z",
+  "published_at": "2026-12-08T23:08:51.509154Z",
   "required": [
     {
       "path": "production_artifacts.pkl",
       "size": 5449249,
-      "modified": "2026-12-08T09:37:16.205636Z"
+      "modified": "2026-12-08T22:59:29.383243Z"
     },
     {
       "path": "lgb_1x2.txt",
       "size": 866960,
-      "modified": "2026-12-08T09:37:16.138634Z"
+      "modified": "2026-12-08T22:59:29.315243Z"
     },
     {
       "path": "lgb_ou25.txt",
       "size": 273747,
-      "modified": "2026-12-08T09:37:16.141635Z"
+      "modified": "2026-12-08T22:59:29.319243Z"
     },
     {
       "path": "lgb_ou15.txt",
       "size": 294886,
-      "modified": "2026-12-08T09:37:16.140635Z"
+      "modified": "2026-12-08T22:59:29.318244Z"
     },
     {
       "path": "lgb_btts.txt",
       "size": 276318,
-      "modified": "2026-12-08T09:37:16.139635Z"
+      "modified": "2026-12-08T22:59:29.316243Z"
     },
     {
       "path": "market_models/manifest.json",
       "size": 7048,
-      "modified": "2026-12-08T09:37:16.162635Z"
+      "modified": "2026-12-08T22:59:29.340243Z"
     },
     {
       "path": "player_prop_models/manifest.json",
       "size": 991,
-      "modified": "2026-12-08T09:37:16.172635Z"
+      "modified": "2026-12-08T22:59:29.350243Z"
     },
     {
       "path": "cv_results_enriched.csv",
       "size": 2769,
-      "modified": "2026-12-08T09:37:15.422622Z"
+      "modified": "2026-12-08T22:59:28.616249Z"
     },
     {
       "path": "weekly_fixtures.json",
       "size": 146,
-      "modified": "2026-12-08T09:48:20.760232Z"
+      "modified": "2026-12-08T23:08:51.415331Z"
     }
   ],
   "optional": [
     {
       "path": "europe_models/manifest.json",
       "size": 178,
-      "modified": "2026-12-08T09:37:16.131634Z"
+      "modified": "2026-12-08T22:59:29.309243Z"
     },
     {
       "path": "europe_cv_results.csv",
       "size": 1888,
-      "modified": "2026-12-08T09:37:16.123634Z"
+      "modified": "2026-12-08T22:59:29.301244Z"
     }
   ]
 }
