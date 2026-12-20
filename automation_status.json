@@ -1,62 +1,62 @@
 {
-  "published_at": "2026-12-19T20:58:19.310268Z",
+  "published_at": "2026-12-20T03:35:14.563480Z",
   "required": [
     {
       "path": "production_artifacts.pkl",
       "size": 5449249,
-      "modified": "2026-12-19T20:49:56.422229Z"
+      "modified": "2026-12-20T03:26:47.376356Z"
     },
     {
       "path": "lgb_1x2.txt",
       "size": 866960,
-      "modified": "2026-12-19T20:49:56.363229Z"
+      "modified": "2026-12-20T03:26:47.314356Z"
     },
     {
       "path": "lgb_ou25.txt",
       "size": 273747,
-      "modified": "2026-12-19T20:49:56.366229Z"
+      "modified": "2026-12-20T03:26:47.317356Z"
     },
     {
       "path": "lgb_ou15.txt",
       "size": 294886,
-      "modified": "2026-12-19T20:49:56.365228Z"
+      "modified": "2026-12-20T03:26:47.316356Z"
     },
     {
       "path": "lgb_btts.txt",
       "size": 276318,
-      "modified": "2026-12-19T20:49:56.364228Z"
+      "modified": "2026-12-20T03:26:47.315356Z"
     },
     {
       "path": "market_models/manifest.json",
       "size": 7048,
-      "modified": "2026-12-19T20:49:56.385229Z"
+      "modified": "2026-12-20T03:26:47.336356Z"
     },
     {
       "path": "player_prop_models/manifest.json",
       "size": 991,
-      "modified": "2026-12-19T20:49:56.393229Z"
+      "modified": "2026-12-20T03:26:47.345356Z"
     },
     {
       "path": "cv_results_enriched.csv",
       "size": 2769,
-      "modified": "2026-12-19T20:49:55.784223Z"
+      "modified": "2026-12-20T03:26:46.720350Z"
     },
     {
       "path": "weekly_fixtures.json",
       "size": 146,
-      "modified": "2026-12-19T20:58:19.244665Z"
+      "modified": "2026-12-20T03:35:14.488286Z"
     }
   ],
   "optional": [
     {
       "path": "europe_models/manifest.json",
       "size": 178,
-      "modified": "2026-12-19T20:49:56.358228Z"
+      "modified": "2026-12-20T03:26:47.309356Z"
     },
     {
       "path": "europe_cv_results.csv",
       "size": 1888,
-      "modified": "2026-12-19T20:49:56.351228Z"
+      "modified": "2026-12-20T03:26:47.302356Z"
     }
   ]
 }
