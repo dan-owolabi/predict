@@ -1,62 +1,62 @@
 {
-  "published_at": "2026-12-23T04:43:47.039429Z",
+  "published_at": "2026-12-23T13:07:57.655429Z",
   "required": [
     {
       "path": "production_artifacts.pkl",
       "size": 5449249,
-      "modified": "2026-12-23T04:36:49.108806Z"
+      "modified": "2026-12-23T13:00:25.663784Z"
     },
     {
       "path": "lgb_1x2.txt",
       "size": 866960,
-      "modified": "2026-12-23T04:36:49.047806Z"
+      "modified": "2026-12-23T13:00:25.587783Z"
     },
     {
       "path": "lgb_ou25.txt",
       "size": 273747,
-      "modified": "2026-12-23T04:36:49.050806Z"
+      "modified": "2026-12-23T13:00:25.590783Z"
     },
     {
       "path": "lgb_ou15.txt",
       "size": 294886,
-      "modified": "2026-12-23T04:36:49.049806Z"
+      "modified": "2026-12-23T13:00:25.589783Z"
     },
     {
       "path": "lgb_btts.txt",
       "size": 276318,
-      "modified": "2026-12-23T04:36:49.048806Z"
+      "modified": "2026-12-23T13:00:25.588784Z"
     },
     {
       "path": "market_models/manifest.json",
       "size": 7048,
-      "modified": "2026-12-23T04:36:49.068806Z"
+      "modified": "2026-12-23T13:00:25.614784Z"
     },
     {
       "path": "player_prop_models/manifest.json",
       "size": 991,
-      "modified": "2026-12-23T04:36:49.077806Z"
+      "modified": "2026-12-23T13:00:25.625783Z"
     },
     {
       "path": "cv_results_enriched.csv",
       "size": 2769,
-      "modified": "2026-12-23T04:36:48.429804Z"
+      "modified": "2026-12-23T13:00:24.833782Z"
     },
     {
       "path": "weekly_fixtures.json",
       "size": 146,
-      "modified": "2026-12-23T04:43:46.966555Z"
+      "modified": "2026-12-23T13:07:57.563653Z"
     }
   ],
   "optional": [
     {
       "path": "europe_models/manifest.json",
       "size": 178,
-      "modified": "2026-12-23T04:36:49.042806Z"
+      "modified": "2026-12-23T13:00:25.579783Z"
     },
     {
       "path": "europe_cv_results.csv",
       "size": 1888,
-      "modified": "2026-12-23T04:36:49.035806Z"
+      "modified": "2026-12-23T13:00:25.571783Z"
     }
   ]
 }
