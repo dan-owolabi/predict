@@ -1,62 +1,62 @@
 {
-  "published_at": "2026-12-30T23:40:47.908902Z",
+  "published_at": "2026-12-31T04:59:25.232352Z",
   "required": [
     {
       "path": "production_artifacts.pkl",
       "size": 5449249,
-      "modified": "2026-12-30T23:33:14.343350Z"
+      "modified": "2026-12-31T04:50:45.277356Z"
     },
     {
       "path": "lgb_1x2.txt",
       "size": 866960,
-      "modified": "2026-12-30T23:33:14.273350Z"
+      "modified": "2026-12-31T04:50:45.209356Z"
     },
     {
       "path": "lgb_ou25.txt",
       "size": 273747,
-      "modified": "2026-12-30T23:33:14.277350Z"
+      "modified": "2026-12-31T04:50:45.212356Z"
     },
     {
       "path": "lgb_ou15.txt",
       "size": 294886,
-      "modified": "2026-12-30T23:33:14.275350Z"
+      "modified": "2026-12-31T04:50:45.211356Z"
     },
     {
       "path": "lgb_btts.txt",
       "size": 276318,
-      "modified": "2026-12-30T23:33:14.274350Z"
+      "modified": "2026-12-31T04:50:45.210356Z"
     },
     {
       "path": "market_models/manifest.json",
       "size": 7048,
-      "modified": "2026-12-30T23:33:14.300350Z"
+      "modified": "2026-12-31T04:50:45.233356Z"
     },
     {
       "path": "player_prop_models/manifest.json",
       "size": 991,
-      "modified": "2026-12-30T23:33:14.309350Z"
+      "modified": "2026-12-31T04:50:45.243356Z"
     },
     {
       "path": "cv_results_enriched.csv",
       "size": 2769,
-      "modified": "2026-12-30T23:33:13.629344Z"
+      "modified": "2026-12-31T04:50:44.561354Z"
     },
     {
       "path": "weekly_fixtures.json",
       "size": 146,
-      "modified": "2026-12-30T23:40:47.825092Z"
+      "modified": "2026-12-31T04:59:25.144777Z"
     }
   ],
   "optional": [
     {
       "path": "europe_models/manifest.json",
       "size": 178,
-      "modified": "2026-12-30T23:33:14.267350Z"
+      "modified": "2026-12-31T04:50:45.203356Z"
     },
     {
       "path": "europe_cv_results.csv",
       "size": 1888,
-      "modified": "2026-12-30T23:33:14.259350Z"
+      "modified": "2026-12-31T04:50:45.195356Z"
     }
   ]
 }
